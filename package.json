@@ -1,0 +1,27 @@
+{
+  "name": "webhook-relay",
+  "version": "1.0.0",
+  "description": "High performance webhook relay and processing system",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "webhook",
+    "relay",
+    "http",
+    "server",
+    "api",
+    "processing",
+    "delivery",
+    "queue"
+  ],
+  "author": "liscoin726",
+  "license": "ISC",
+  "dependencies": {
+    "path-to-regexp": "^6.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

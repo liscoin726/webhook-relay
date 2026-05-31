@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.DS_Store
+webhooks/
+*.swp
+*.swo
+coverage/
+.nyc_output/
+dist/
+build/
